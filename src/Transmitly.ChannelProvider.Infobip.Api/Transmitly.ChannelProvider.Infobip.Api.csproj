@@ -46,8 +46,8 @@
 		<PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.403" PrivateAssets="All" />
 		<PackageReference Include="PolySharp" Version="1.16.0" PrivateAssets="All" />
 		<PackageReference Include="System.Text.Json" Version="10.0.14" Condition="'$(TargetFrameworkIdentifier)' == '.NETFramework' or '$(TargetFrameworkIdentifier)' == '.NETStandard'" />
-		<PackageReference Include="Transmitly" Version="0.5.0" />
-		<PackageReference Include="Transmitly.ChannelProvider.Infobip.Configuration" Version="0.5.0" />
+		<PackageReference Include="Transmitly" Version="0.5.1" />
+		<PackageReference Include="Transmitly.ChannelProvider.Infobip.Configuration" Version="0.5.1" />
 	</ItemGroup>
 	<ItemGroup Condition="'$(TargetFrameworkIdentifier)' == '.NETFramework'">
 		<Reference Include="System.Net.Http" />
